@@ -50,7 +50,7 @@ Features we could consider adding.  For now, this is just a brain dump.
 - [ ] Smart read based on file extension.
 - [ ] Smart decompression / compression.
 - [ ] Save-as.
-- [ ] Save-as with different formt.
+- [ ] Save-as with different file format.
 
 ### Analytics
 
