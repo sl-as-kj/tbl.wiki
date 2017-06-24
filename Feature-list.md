@@ -15,7 +15,7 @@ Features we could consider adding.  For now, this is just a brain dump.
 
 - [ ] PageUp / PageDown.
 - [ ] Fast navigation shortcuts.
-- [ ] Move cursor on mouse click.
+- [x] Move cursor on mouse click.
 - [ ] Find / find next value.
 
 ### Editing
