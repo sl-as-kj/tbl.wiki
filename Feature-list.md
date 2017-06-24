@@ -3,6 +3,7 @@ Features we could consider adding.  For now, this is just a brain dump.
 ### Display
 
 - [ ] Show/hide column headers.
+- [ ] Expand/elide long column headers.
 - [ ] Show/hide row numbers.
 - [ ] Freeze rows at top (and bottom?).
 - [ ] Freeze cols at left (and right?).
@@ -10,6 +11,16 @@ Features we could consider adding.  For now, this is just a brain dump.
 - [ ] Show/hide columns
 - [ ] Hide columns with identical values.
 - [ ] Show column dtypes.
+- [ ] Change column separators / padding.
+
+### Formatting
+
+- [ ] Proper formatting.
+- [ ] Adjust column width.
+- [ ] Adjust float precision.
+- [ ] Show epoch sec / ns as datetime.
+- [ ] Compact bool formatting (check or x?)
+- [ ] Colorize missing / NaN values.
 
 ### Navigation
 
@@ -27,6 +38,19 @@ Features we could consider adding.  For now, this is just a brain dump.
 - [ ] Reorganize columns.  (display or edit?)
 - [ ] Sort rows by column value.  (display or edit?)
 - [ ] Convert column dtype.
+
+### I/O
+
+- [ ] Proper CSV reader.
+- [ ] CSV writer.
+- [ ] Pickled dataframe reader.
+- [ ] Pickled dataframe writer.
+- [ ] HDF5 reader. (?)
+- [ ] HDF5 writer.
+- [ ] Smart read based on file extension.
+- [ ] Smart decompression / compression.
+- [ ] Save-as.
+- [ ] Save-as with different formt.
 
 ### Analytics
 
