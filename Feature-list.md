@@ -28,6 +28,10 @@ Features we could consider adding.  For now, this is just a brain dump.
 - [ ] Fast navigation shortcuts.
 - [x] Move cursor on mouse click.
 - [ ] Find / find next value.
+- [ ] Select row range.
+- [ ] Multi-select rows. (?)
+- [ ] Select column range.
+- [ ] Multi-select columns. (?)
 
 ### Editing
 
