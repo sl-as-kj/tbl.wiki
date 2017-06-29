@@ -35,6 +35,7 @@ Features we could consider adding.  For now, this is just a brain dump.
 
 ### Editing
 
+- [ ] Read-only mode / flag.
 - [ ] Change single value.
 - [x] Delete row.
 - [ ] Delete row range.
