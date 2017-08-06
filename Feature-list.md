@@ -4,7 +4,7 @@ Features we could consider adding.  For now, this is just a brain dump.
 
 - [ ] Show/hide column headers.
 - [ ] Expand/elide long column headers.
-- [ ] Show/hide row numbers.
+- [x] Show/hide row numbers.
 - [ ] Freeze rows at top (and bottom?).
 - [ ] Freeze cols at left (and right?).
 - [ ] Filter rows based on criterion.
