@@ -3,7 +3,7 @@
 - [ ] well-designed display
 - [ ] well-designed status bar
 - [ ] well-designed navigation keys
-- [ ] basic numerical formatting
+- [ ] basic numerical formatting with good defaults
 - [ ] delete row
 - [ ] delete column
 - [ ] move column
