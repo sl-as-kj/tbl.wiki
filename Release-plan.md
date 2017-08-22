@@ -1,9 +1,10 @@
 # Version 0.5
 
-- [ ] well-designed display
+- [ ] efficient, visually appealing display
 - [ ] well-designed status bar
 - [ ] well-designed navigation keys
 - [ ] basic numerical formatting with good defaults
+- [ ] adjust column width, precision
 - [ ] delete row
 - [ ] delete column
 - [ ] move column
@@ -16,6 +17,6 @@
 
 - [ ] basic documentation
 - [ ] installation documentation
-- [ ] basic unit test coverag
+- [ ] basic unit test coverage
 - [ ] PyPI project
 - [ ] anaconda packages
