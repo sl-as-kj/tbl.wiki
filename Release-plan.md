@@ -15,6 +15,7 @@
 
 # Version 0.9
 
+- [ ] finalize project and package name
 - [ ] basic documentation
 - [ ] installation documentation
 - [ ] basic unit test coverage
